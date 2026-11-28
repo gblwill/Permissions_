@@ -151,6 +151,22 @@
     }
   },
 
+   "109115432": {
+    "Name": "Heiwa",
+    "Health": 500,
+    "Itens": [
+      { "Nome": "Rinnegan" },
+      { "Nome": "Susanoo" },
+      { "Nome": "Colateral" },
+      { "Nome": "Raio" }
+    ],
+    "Colors": {
+      "Nome": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] },
+      "Patente": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] },
+      "Team": { "Texto": [0, 0, 0], "Borda": [255, 255, 0] }
+    }
+  },
+
    "8901966": {
     "Name": "Clã Uchiha",
     "MaxAbilities": 10,
